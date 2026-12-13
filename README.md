@@ -12,6 +12,18 @@
 
 Sleep Sounds helps you fall asleep with over 100 calming sounds, from rain and the sea to fans and flights, a mixer to layer your own soundscapes, a sleep timer with gentle fades, and offline playback. No internet permission.
 
+### Sounds
+
+- **100+ recordings:** Built in and played offline.
+- **Mixer:** Layer sounds with volume and stereo balance.
+- **Your own audio:** Import a recording you love.
+
+### Sleep
+
+- **Sleep timer:** Quick times or custom, with a gentle fade.
+- **Bedroom themes:** Dark themes for night time.
+- **Background playback:** Keeps playing with the screen off.
+
 ## Download the Sleep Sounds APK
 
 - **Official download:** [torusapps.com/sleep-sounds](https://torusapps.com/sleep-sounds/), with the app's screens, release notes and privacy X-ray.
